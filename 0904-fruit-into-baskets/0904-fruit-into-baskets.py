@@ -1,38 +1,29 @@
-class Solution(object):
-    def totalFruit(self, fruits):
-        """
-        :type fruits: List[int]
-        :rtype: int
-        """
-    # brute force solution - time complexity- O(n^2)
-
-        # hashmap={}
-        # max_len=0
+class Solution:
+    def totalFruit(self, fruits: list[int]) -> int:
+        # maximum=0
         # for i in range(len(fruits)):
-        #     hashmap={}
-        #     for j in range(i,len(fruits)):
-        #         hashmap[fruits[j]]=hashmap.get(fruits[j],0)+1
-        #         if len(hashmap)>2:
+        #     length=0
+        #     f={}
+        #     for j in range(i, len(fruits)):
+        #         f[fruits[j]]=f.get(fruits[j],0)+1
+        #         if len(f)>2:
         #             break
-        #         max_len=max(max_len,j-i+1)
-
-        # return max_len
-
-    # optimal sol - o(n) and space- O(k)
+        #     length=j-i+1
+        #     maximum=max(length, maximum)
+        # return maximum
         l=0
-        hashmap={}
-        max_len=0
+        m=0
+        f={}
+        maximum=0
         for r in range(len(fruits)):
-            hashmap[fruits[r]]=hashmap.get(fruits[r],0)+1
+            f[fruits[r]]=f.get(fruits[r],0)+1
+            while len(f)>2:
+                f[fruits[l]]-=1
 
-            while len(hashmap)>2: 
-                hashmap[fruits[l]]-=1
-                if hashmap[fruits[l]]==0:   
-                    del hashmap[fruits[l]]
-                
+                if f[fruits[l]]==0:
+                    del f[fruits[l]]
                 l+=1
-            max_len=max(max_len,r-l+1)
-        return max_len
-                
-                
-                
+            length= r-l+1
+            maximum=max(length, maximum)
+        return maximum
+
