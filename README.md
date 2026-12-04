@@ -115,6 +115,7 @@ A collection of LeetCode questions
 | [0567-permutation-in-string](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0692-top-k-frequent-words) |
 | [0981-time-based-key-value-store](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0981-time-based-key-value-store) |
+| [3884-first-matching-character-from-both-ends](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -212,6 +213,7 @@ A collection of LeetCode questions
 | [0567-permutation-in-string](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0567-permutation-in-string) |
 | [0881-boats-to-save-people](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
