@@ -40,6 +40,7 @@ A collection of LeetCode questions
 | [0283-move-zeroes](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0485-max-consecutive-ones](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0496-next-greater-element-i) |
 | [0502-ipo](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0502-ipo) |
 | [0523-continuous-subarray-sum](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0523-continuous-subarray-sum) |
