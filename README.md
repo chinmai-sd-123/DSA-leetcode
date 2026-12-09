@@ -49,6 +49,7 @@ A collection of LeetCode questions
 | [0643-maximum-average-subarray-i](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0692-top-k-frequent-words](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0735-asteroid-collision](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0875-koko-eating-bananas) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions
 | [0238-product-of-array-except-self](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0238-product-of-array-except-self) |
 | [0523-continuous-subarray-sum](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0713-subarray-product-less-than-k](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Union-Find
 |  |
@@ -188,6 +190,7 @@ A collection of LeetCode questions
 | [0268-missing-number](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0875-koko-eating-bananas](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0981-time-based-key-value-store) |
 | [1004-max-consecutive-ones-iii](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -262,6 +265,7 @@ A collection of LeetCode questions
 | [0438-find-all-anagrams-in-a-string](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [0713-subarray-product-less-than-k](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/chinmai-sd-123/DSA-leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Matrix
